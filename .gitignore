@@ -1,0 +1,14 @@
+# Credenciales y configuración local (el repositorio puede ser público)
+# "**/" hace que la regla valga aunque el proyecto esté dentro de subcarpetas
+**/src/config/conexion.php
+.env
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Bitácoras y temporales
+*.log
+
+# Adminer lo descarga .devcontainer/instalar-entorno.sh; no se versiona
+dev/adminer.php
